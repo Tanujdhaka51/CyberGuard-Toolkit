@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard Toolkit</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <h1>🛡️ CyberGuard Toolkit</h1>
+    <p>Your Personal Cybersecurity Assistant</p>
+
+    <div class="menu">
+        <a href="#about">About</a>
+        <a href="#password">Password</a>
+        <a href="#generator">Generator</a>
+        <a href="#hash">Hash</a>
+        <a href="#url">URL</a>
+        <a href="#tips">Tips</a>
+    </div>
+</nav>
+
+<section class="about" id="about">
+    <h2>About Project</h2>
+    <p>
+        CyberGuard Toolkit is a web-based cybersecurity toolkit developed
+        using Python and Flask. It helps users improve their cyber safety
+        by providing multiple security tools in one place.
+    </p>
+
+    <ul>
+        <li>Password Strength Checker</li>
+        <li>Secure Password Generator</li>
+        <li>MD5 & SHA-256 Hash Generator</li>
+        <li>URL Safety Checker</li>
+        <li>Cyber Safety Tips</li>
+    </ul>
+</section>
+
+<hr>
+
+<h2 id="password">Password Strength Checker</h2>
+
+<form method="POST">
+    <input type="password" name="password" placeholder="Enter Password">
+    <button type="submit">Check Strength</button>
+</form>
+
+<h3>{{ password_strength }}</h3>
+
+<hr>
+
+<h2 id="generator">Secure Password Generator</h2>
+
+<form method="POST">
+    <button type="submit" name="generate" value="1">
+        Generate Password
+    </button>
+</form>
+
+<h3>{{ generated_password }}</h3>
+
+<hr>
+
+<h2 id="hash">File Hash Generator</h2>
+
+<form method="POST">
+    <input type="text" name="text" placeholder="Enter text">
+    <button type="submit">Generate Hash</button>
+</form>
+
+<p><b>MD5:</b> {{ md5_hash }}</p>
+<p><b>SHA-256:</b> {{ sha256_hash }}</p>
+
+<hr>
+
+<h2 id="url">URL Safety Checker</h2>
+
+<form method="POST">
+    <input type="text" name="url" placeholder="Enter a website URL">
+    <button type="submit">Check URL</button>
+</form>
+
+<h3>{{ url_result }}</h3>
+
+<hr>
+
+<h2 id="tips">Cyber Safety Tips</h2>
+
+<ul>
+    <li>Use strong and unique passwords.</li>
+    <li>Never click suspicious email links.</li>
+    <li>Keep your software updated.</li>
+    <li>Enable Two-Factor Authentication (2FA).</li>
+    <li>Keep regular backups of important data.</li>
+</ul>
+
+<footer class="footer">
+    <hr>
+
+    <h3>CyberGuard Toolkit</h3>
+
+    <p>Developed by: <b>Tanuj</b></p>
+
+    <p>Honeywell Cybersecurity Internship 2026</p>
+
+    <p>Built using Python, Flask, HTML and CSS</p>
+</footer>
+
+</body>
+</html>

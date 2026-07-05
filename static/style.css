@@ -1,0 +1,166 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 30px;
+}
+
+h1 {
+    color: #00ff99;
+}
+
+h2 {
+    color: #00ccff;
+}
+
+form {
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #00ff99;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #00cc66;
+}
+
+hr {
+    margin: 30px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+p, h3 {
+    color: #ffffff;
+}
+.navbar {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px #00ff99;
+}
+
+.navbar h1 {
+    margin: 0;
+    color: #00ff99;
+}
+
+.navbar p {
+    margin-top: 8px;
+    color: #cccccc;
+}
+.about {
+    background: #1b1b1b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 5px solid #00ff99;
+}
+
+.about h2 {
+    color: #00d4ff;
+}
+
+.about p,
+.about li {
+    color: white;
+    line-height: 1.6;
+}
+
+.about ul {
+    padding-left: 20px;
+}
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #cccccc;
+}
+
+.footer h3 {
+    color: #00ff99;
+}
+
+.footer p {
+    margin: 6px 0;
+}
+/* ---------- Smooth Animations ---------- */
+
+button{
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00ff99;
+}
+
+input{
+    transition: 0.3s;
+}
+
+input:focus{
+    border:2px solid #00ff99;
+    box-shadow:0 0 15px #00ff99;
+    outline:none;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px #00ff99;
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.footer h3{
+    color:#00ff99;
+}
+
+hr{
+    margin:35px auto;
+    width:80%;
+}
+.menu {
+    margin-top: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #00ff99;
+}
